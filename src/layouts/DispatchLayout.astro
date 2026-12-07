@@ -13,7 +13,7 @@ interface Props {
 const { title, description = 'Emory NLP Dispatch — research magazine from Emory NLP.' } = Astro.props;
 const fullTitle =
 	title === 'Emory NLP Dispatch' ? 'Emory NLP Dispatch · Emory NLP' : `${title} · Emory NLP Dispatch · Emory NLP`;
-const ogImage = absoluteSiteUrl('/emorynlp-logo.png', Astro.site);
+const ogImage = absoluteSiteUrl('/emorynlp-logo.png', Astro.site!);
 ---
 
 <html lang="en">

@@ -10,7 +10,6 @@ export type PublicationListingFields = {
 	forthcoming?: boolean;
 	publicationType?: 'conference' | 'journal' | 'preprint' | 'workshop' | 'other';
 	masthead?: string;
-	topics?: string[];
 	abstract?: string;
 	dek?: string;
 };

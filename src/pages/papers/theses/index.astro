@@ -36,7 +36,7 @@ const degreeOrder = [
 	'Dissertation',
 	'Other',
 ];
-const degreeSet = new Set(items.map((t) => t.data.degree));
+const degreeSet = new Set<string>(items.map((t) => t.data.degree));
 const degreeOptions = degreeOrder.filter((d) => {
 	if (d === 'Undergrad') {
 		return degreeSet.has('BS') || degreeSet.has('BA');

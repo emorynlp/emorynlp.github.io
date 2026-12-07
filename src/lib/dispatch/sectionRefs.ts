@@ -37,7 +37,7 @@ export function normalizeThesisRef(raw: DispatchThesisRef): NormalizedThesisRef 
 	};
 }
 
-function assertAtMostOneFeatured<T extends { featured: boolean }>(
+function assertAtMostOneFeatured<T extends { featured?: boolean }>(
 	section: string,
 	items: T[],
 	issueId: string,

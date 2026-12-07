@@ -3,7 +3,7 @@ import type { ResolvedColumn, ResolvedColumnFull } from '../../lib/dispatch/reso
 
 type ColumnArticle = ResolvedColumn &
 	Partial<{
-		Content: import('astro').MarkdownInstance<Record<string, never>>['default'];
+		Content: Awaited<ReturnType<typeof import('astro:content').render>>['Content'];
 	}>;
 
 interface Props {
@@ -12,7 +12,7 @@ interface Props {
 
 const { articles } = Astro.props;
 
-function isFullColumn(article: ColumnArticle): article is ResolvedColumnFull & ColumnArticle {
+function isFullColumn(article: ColumnArticle): article is ResolvedColumnFull & Required<Pick<ColumnArticle, 'Content'>> {
 	return article.format === 'full' && article.Content !== undefined;
 }
 ---
