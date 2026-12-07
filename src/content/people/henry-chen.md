@@ -13,7 +13,7 @@ aliases:
 achievements:
   - title: 'Highest Honor in Computer Science'
     when: '05/2017'
-    url: '/news/20170508-undergraduate-honors-2017/'
+    url: '/news/20170506-undergraduate-honors-2017/'
   - title: Trevor Evans Award
     when: 04/2017
     issuer: Emory Mathematics

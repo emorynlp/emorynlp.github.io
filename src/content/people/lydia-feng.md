@@ -21,8 +21,8 @@ education:
     institution: Emory University
     endYear: 2021
 footerPhoto:
-  src: /news/lydia-feng-1.webp
-  alt: Lydia Feng and Jinho Choi
+  src: /news/20210428-hoodie-design-contest-1.webp
+  alt: Lydia Feng
   caption: Lydia Feng won the Emory NLP Hoodie Design Contest.
 ---
 **Lydia Feng** earned a BS in Computer Science and BA in Linguistics from Emory University (Spring 2021). After Emory, Lydia moved to [PricewaterhouseCoopers LLP](https://www.pwc.com) as a technical consultant.
