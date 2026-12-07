@@ -26,5 +26,5 @@ Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy-
 
 ## Claude Code setup
 
-- `.claude/skills/` — adding news, members, papers and seminars; converting photos
+- `.claude/skills/` — adding news, members, papers and seminars; uploading presentation slides; converting photos
 - `.claude/rules/` — constraints that apply when editing matching files
