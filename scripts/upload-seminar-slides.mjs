@@ -12,7 +12,7 @@
  *   node scripts/upload-seminar-slides.mjs deck.pdf --date 20210408 --speakers "Mack Hutsell,Daniil Huryn"
  *   node scripts/upload-seminar-slides.mjs deck.pdf --date 2025-04-11 --speaker "Grace Byun" --dry-run
  *
- * Upload requires rclone with a Drive remote (see .cursor/skills/add-seminar/SKILL.md).
+ * Upload requires rclone with a Drive remote (see .claude/skills/add-seminar/SKILL.md).
  * Set RCLONE_REMOTE (default: gdrive) and optionally RCLONE_DRIVE_FOLDER_ID.
  */
 import { execFileSync, spawnSync } from 'child_process';

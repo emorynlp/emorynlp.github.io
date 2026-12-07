@@ -20,8 +20,8 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# Cursor editor config (rules, skills)
-# .cursor/ is intentionally tracked — skills and rules are project-specific
+# Claude Code: .claude/ (rules, skills) is intentionally tracked; personal settings are not
+.claude/settings.local.json
 
 # Python cache
 __pycache__/

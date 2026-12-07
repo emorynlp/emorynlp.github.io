@@ -60,17 +60,17 @@ Do **not** fabricate social profile IDs, publication counts, or bio details. Use
 
 ### 2. Photo
 
-- The user will supply the file. Copy / move it to **`public/people/`** keeping the original filename for now.
+- The user will supply the file. Copy / move it to **`public/people/{slug}.{ext}`** (rename it to the slug now, keeping its extension). The script names its output after the input file, so a file left as `IMG_1234.jpg` would become `IMG_1234.webp` and not match the profile.
 - **Check the file extension, then run the appropriate command:**
 
   **If the file is `.jpg` / `.jpeg` / `.png`** — the script converts to WebP, resizes to ≤600×600, and deletes the original:
   ```bash
-  node scripts/resize-people-photo.mjs {filename}
+  node scripts/resize-people-photo.mjs {slug}.{ext}
   ```
 
   **If the file is already `.webp`** — the script resizes in-place if over 600px, no conversion needed:
   ```bash
-  node scripts/resize-people-photo.mjs {filename}
+  node scripts/resize-people-photo.mjs {slug}.webp
   ```
 
   Either way, the same command handles both cases. Requires `cwebp`/`dwebp` (`brew install webp`).

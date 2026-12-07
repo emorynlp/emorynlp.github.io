@@ -1,10 +1,8 @@
 ---
-description: People / Alumni roster layout and ContentCard — do not regress
-globs:
-  - src/pages/people/**/*.astro
-  - src/components/ContentCard.astro
-  - src/styles/global.css
-alwaysApply: false
+paths:
+  - "src/pages/people/**/*.astro"
+  - "src/components/ContentCard.astro"
+  - "src/styles/global.css"
 ---
 
 # People roster (do not revert)

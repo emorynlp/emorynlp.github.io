@@ -127,7 +127,7 @@ Tone is auto-inferred from the label when omitted — see `src/lib/dispatch/pape
 
 Examples (not exhaustive):
 
-`Safe AI`, `Agentic AI`, `Conversational AI`, `Generative AI`, `Multimodal AI`, `LLM Evaluation`, `Human-AI Interaction`
+`AI Safety`, `Agentic AI`, `Conversational AI`, `Generative AI`, `Multimodal AI`, `LLM Evaluation`, `Human-AI Interaction`
 
 **Leave out** this tag when the paper is foundational/core NLP with no particular subfield framing — do **not** use `General NLP` here.
 
