@@ -32,10 +32,12 @@ const yearRangeMax =
 	papers.length > 0 ? Math.max(...papers.map((p) => p.data.year)) : new Date().getFullYear();
 
 const pickerYearMin = 2015;
-const pickerYearMax = new Date().getFullYear();
+const currentYear = new Date().getFullYear();
+/** Forthcoming papers can be dated past the current year; keep them inside the picker. */
+const pickerYearMax = Math.max(currentYear, yearRangeMax);
 const startYearOptions: number[] = [];
 for (let y = pickerYearMin; y <= pickerYearMax; y++) startYearOptions.push(y);
-const defaultStartYear = Math.min(pickerYearMax, Math.max(pickerYearMin, pickerYearMax - 3));
+const defaultStartYear = Math.min(pickerYearMax, Math.max(pickerYearMin, currentYear - 3));
 const defaultEndYear = Math.min(pickerYearMax, Math.max(defaultStartYear, yearRangeMax));
 const endYearOptions: number[] = [];
 for (let y = defaultStartYear; y <= pickerYearMax; y++) endYearOptions.push(y);

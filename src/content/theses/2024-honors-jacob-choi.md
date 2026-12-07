@@ -9,7 +9,7 @@ abstract: |
 term: "Spring 2024"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/1vMb586SRwX9iKUcfp4GXWvV-C4ejY5_8/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/j9602216f?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/j9602216f"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Davide Fossati, Computer Science, Emory University"

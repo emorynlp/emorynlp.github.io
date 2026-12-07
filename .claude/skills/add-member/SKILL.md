@@ -60,23 +60,36 @@ Do **not** fabricate social profile IDs, publication counts, or bio details. Use
 
 ### 2. Photo
 
-- The user will supply the file. Copy / move it to **`public/people/{slug}.{ext}`** (rename it to the slug now, keeping its extension). The script names its output after the input file, so a file left as `IMG_1234.jpg` would become `IMG_1234.webp` and not match the profile.
-- **Check the file extension, then run the appropriate command:**
+The final file is always **`public/people/{slug}.webp`**: a square headshot, cropped to match the other profiles. The `photo` frontmatter field is **not needed**, since the site auto-resolves `.webp` by slug.
 
-  **If the file is `.jpg` / `.jpeg` / `.png`** — the script converts to WebP, resizes to ≤600×600, and deletes the original:
-  ```bash
-  node scripts/resize-people-photo.mjs {slug}.{ext}
-  ```
+**Framing:**
 
-  **If the file is already `.webp`** — the script resizes in-place if over 600px, no conversion needed:
-  ```bash
-  node scripts/resize-people-photo.mjs {slug}.webp
-  ```
+- **Shape:** square.
+- **Top margin:** about 4% of the crop height above the hair.
+- **Head size:** top of hair to chin fills about 58% of the crop height, so less of the body shows.
+- **Centering:** center on the face, even if that trims a shoulder a little.
+- **Size:** 600×600 at most. Never upscale.
 
-  Either way, the same command handles both cases. Requires `cwebp`/`dwebp` (`brew install webp`).
+**Steps:**
 
-- The final file will always be **`public/people/{slug}.webp`**.
-- The `photo` frontmatter field is **not needed** — the site auto-resolves `.webp` by slug.
+1. Look at the original and estimate, in pixels, the top of the hair (`hairY`), the bottom of the chin (`chinY`) and the horizontal center of the face (`faceX`). Get its dimensions with `sips -g pixelWidth -g pixelHeight {file}`.
+2. Compute the crop square:
+   - `side = (chinY - hairY) / 0.58`
+   - `x = faceX - side / 2`
+   - `y = hairY - 0.04 * side`
+
+   Keep the square inside the image: shift it if it crosses an edge, and shrink `side` if it is larger than the image.
+3. Crop and convert in one command, from the original file. Drop `-resize 600 600` when `side` is under 600.
+   ```bash
+   cwebp -q 85 -crop {x} {y} {side} {side} -resize 600 600 {original} -o public/people/{slug}.webp
+   ```
+4. Preview the result and adjust the crop if the framing is off or the photo is sideways (`cwebp` ignores EXIF rotation):
+   ```bash
+   dwebp public/people/{slug}.webp -o {scratch-dir}/{slug}.png
+   ```
+5. If `side` is under 600, tell the user the photo may look soft and ask for a larger original.
+
+Requires `cwebp`/`dwebp` (`brew install webp`). `scripts/resize-people-photo.mjs` only converts and resizes, so it does not replace the crop.
 
 ### 3. Frontmatter
 

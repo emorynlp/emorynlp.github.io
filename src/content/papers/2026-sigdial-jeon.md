@@ -28,4 +28,7 @@ abstract: >-
   and automatically deploy comparative A/B surveys. Through an in-the-wild evaluation with 8
   distinct personas, we demonstrate that PersonaKit provides an extensible, end-to-end framework
   for studying complex sociolinguistic behaviors in next-generation spoken agents.
+paperUrl: 'https://aclanthology.org/2026.sigdial-1.42/'
+resourceUrl: 'https://github.com/emorynlp/PersonaStudyKit'
+posterUrl: 'https://drive.google.com/file/d/1RjqRMNHpcJj2CCYul1EiE7cXMj5QdO6k/view?usp=sharing'
 ---

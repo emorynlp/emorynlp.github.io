@@ -7,7 +7,7 @@ venue: 'Annual Meeting of the Special Interest Group on Discourse and Dialogue (
 year: 2026
 published: '2026-08-04'
 publicationType: conference
-presenter: 'Henry Gao'
+presenter: 'Jinho D. Choi'
 topics:
   researchField: Conversational AI
   applicationDomain: Task-oriented Dialogue
@@ -31,4 +31,7 @@ abstract: >-
   the proposed approach produces coherent and task-effective dialogues without any annotated data.
   Using Gemma-3-27b-it as the backbone, our system achieves a dialogue state F1 of 86.3%,
   outperforming GALAXY (84.3%) and MARS (84.6%).
+paperUrl: 'https://aclanthology.org/2026.sigdial-1.54/'
+resourceUrl: 'https://github.com/emorynlp/TODEval'
+posterUrl: 'https://drive.google.com/file/d/1O5rU6mi3ke2-JubrJJWoOcZ3lg5Mgark/view?usp=sharing'
 ---

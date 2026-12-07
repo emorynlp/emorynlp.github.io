@@ -8,6 +8,10 @@ github: 'https://github.com/nayoung-choi'
 linkedin: 'https://www.linkedin.com/in/nayoung-%E2%80%8Dchoi-b6b6a9202/'
 semanticScholar: 'https://www.semanticscholar.org/author/Nayoung-Choi/2138403239'
 achievements:
+  - title: Outstanding Application Award
+    when: 08/2026
+    issuer: SIGDIAL 2026
+    url: '/news/20260805-sigdial-2026-award/'
   - title: Excellence in Research Assistance
     when: 05/2026
     issuer: Emory Computer Science

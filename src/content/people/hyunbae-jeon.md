@@ -8,6 +8,7 @@ current: false
 startTerm: Fall 2025
 endTerm: Spring 2026
 github: 'https://github.com/HarryJeon24'
+semanticScholar: 'https://www.semanticscholar.org/author/Hyunbae-Jeon/2256999196'
 linkedin: 'https://www.linkedin.com/in/hyunbae-jeon-791855311/'
 achievements:
   - title: 'The Korea Society, "Startup Scene: Entrepreneurs of Tomorrow" — finalist (NYC pitch)'
@@ -23,4 +24,4 @@ education:
     institution: Emory University
     endYear: 2025
 ---
-**Hyunbae (Harry) Jeon** earned a BS in Computer Science and Technology from Emory University (Spring 2025), and an MS in Computer Science at Emory University (Spring 2026). After Emory, Hunbae founded [Cuddles ANC](https://cuddles-anc.com).
+**Hyunbae (Harry) Jeon** earned a BS in Computer Science and Technology from Emory University (Spring 2025), and an MS in Computer Science at Emory University (Spring 2026). After Emory, Hyunbae founded [Cuddles ANC](https://cuddles-anc.com).

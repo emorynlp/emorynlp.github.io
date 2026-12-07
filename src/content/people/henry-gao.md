@@ -8,6 +8,7 @@ startTerm: Fall 2025
 endTerm: Spring 2026
 linkedin: 'https://www.linkedin.com/in/henry-gao-597626219/'
 github: 'https://github.com/Henry-Gao-2004'
+semanticScholar: 'https://www.semanticscholar.org/author/Henry-Gao/2424394078'
 achievements:
   - title: 'Highest Honor in Computer Science'
     when: '05/2026'

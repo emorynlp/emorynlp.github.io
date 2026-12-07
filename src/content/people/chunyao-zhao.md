@@ -19,4 +19,4 @@ education:
     institution: McGill University
     endYear: 2024
 ---
-**Chunyao Zhao (Timothy Xu)** earned an MS in Computer Science at Emory University (Spring 2026).
+**Chunyao Zhao (Timothy Xu)** earned an MS in Computer Science at Emory University (Spring 2026). After Emory, Chunyao moved to [Universal Processing](https://www.uprocessing.com) as a Technical Support Associate.

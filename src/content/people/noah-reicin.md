@@ -7,7 +7,7 @@ startTerm: Fall 2025
 endTerm: Spring 2026
 linkedin: 'https://www.linkedin.com/in/noah-reicin/'
 github: 'https://github.com/nreicin02'
-semanticScholar: 'https://www.semanticscholar.org/author/2406995150'
+semanticScholar: 'https://www.semanticscholar.org/author/Noah-Reicin/2406995150'
 achievements:
   - title: 'Highest Honor in Computer Science'
     when: '05/2026'

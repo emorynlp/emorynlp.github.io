@@ -11,7 +11,7 @@ abstract: |
 term: "Spring 2024"
 department: "Computer Science and Informatics"
 slidesUrl: "https://drive.google.com/file/d/1_7T5DNcx-xevgUP5zG1srG9FHhrTAOCr/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/4m90dx042?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/4m90dx042"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Joyce Ho, Computer Science, Emory University"

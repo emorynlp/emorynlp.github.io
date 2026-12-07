@@ -389,6 +389,8 @@ const seminars = defineCollection({
 		/** Wall-clock time line from the legacy seminar page (e.g. `3:00 - 4:00 PM`). */
 		time: z.string().optional(),
 		speakers: z.array(z.string()).optional(),
+		/** Short label for the kind of talk (e.g. `Dissertation Defense Practice`). */
+		note: z.string().optional(),
 		abstract: z.string().optional(),
 		/** Guest or speaker biography; rendered like the abstract on the detail page. */
 		bio: z.string().optional(),

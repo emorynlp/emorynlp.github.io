@@ -9,7 +9,7 @@ abstract: |
 term: "Spring 2025"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/1vWiayqVXMkvGUEh_Dl6_JkhC9-dQVW0J/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/kd17cv244?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/kd17cv244"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Joyce C. Ho, Computer Science, Emory University"

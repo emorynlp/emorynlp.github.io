@@ -11,7 +11,7 @@ abstract: |
 term: "Spring 2025"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/1eHaLptGph-1tDIZzTcnHfo_J0tCfxzMI/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/c247dt52p?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/c247dt52p"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Xiao Hu, School of Nursing, Emory University"

@@ -11,7 +11,7 @@ abstract: |
 term: "Fall 2025"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/138m5UboDgJxtRjgBb4g8vQo3brjg8gSw/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/gt54kp696?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/gt54kp696"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Wei Jin, Computer Science,Emory University"

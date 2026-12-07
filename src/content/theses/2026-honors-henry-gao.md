@@ -16,6 +16,7 @@ abstract: |
   Experimental results demonstrate that the proposed framework can generate coherent and effective task-oriented dialogues without relying on annotated data, highlighting the potential of instruction-driven approaches for building scalable and data-efficient dialogue systems. Using a 27b gemma3 model, the system achieves 86.3% F1 Score on dialogue states, outperforming models which we have access to the responses, GALAXY TOD (84.3%) and MARS TOD (84.6%).
 term: "Spring 2026"
 department: "Computer Science"
+paperUrl: "https://etd.library.emory.edu/concern/etds/f1881n600"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Steven La Fleur, Computer Science, Emory University"

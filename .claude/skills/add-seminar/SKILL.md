@@ -49,6 +49,7 @@ Ask for anything missing before editing files.
 **Optional:**
 
 - **abstract** — omit or `TBA` until known
+- **note** — short label for the kind of talk (e.g. `Dissertation Defense Practice`, `Qualifying Exam Practice`); shown on the list and detail pages and searchable. Only add it when the user says what kind of talk it is
 - **videoUrl** — recording after the fact
 - **coverImage** — `/seminars/{slug}.webp` under `public/` (optional; single-speaker talks also use people photo on the list)
 - **Markdown body** — guest bio, etc. (uncommon for internal talks)

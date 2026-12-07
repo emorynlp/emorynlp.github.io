@@ -9,7 +9,7 @@ abstract: |
 term: "Spring 2025"
 department: "Quantitative Theory and Methods (Neuroscience and Behavioral Biology)"
 slidesUrl: "https://drive.google.com/file/d/1vWiayqVXMkvGUEh_Dl6_JkhC9-dQVW0J/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/qz20sv14b?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/qz20sv14b"
 committee:
   - "Jinho D. Choi, Quantitative Theory and Methods, Emory University (Chair)"
   - "Alex Grizzell, Neuroscience and Behavioral Biology, Emory University"

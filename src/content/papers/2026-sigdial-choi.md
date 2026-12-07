@@ -28,4 +28,6 @@ abstract: >-
   the agent structured elaboration, with and without educational scaffolding. Our findings show
   that prompt framing shapes the form and consistency of children's narrative contributions,
   structuring how they participate in co-creative dialogue with AI.
+slidesUrl: "https://drive.google.com/file/d/1PLMIJuJPiFQlgjOtN0GTE51Sve-6WL6X/view?usp=sharing"
+paperUrl: 'https://aclanthology.org/2026.sigdial-1.3/'
 ---

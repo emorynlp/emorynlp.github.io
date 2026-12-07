@@ -53,8 +53,8 @@ const termCatalog: { value: string; label: string }[] = termGroups.map(({ term }
 	label: term,
 }));
 
-function seminarSubline(time?: string, location?: string): string | undefined {
-	const parts = [time?.trim(), location?.trim()].filter(Boolean);
+function seminarSubline(note?: string, time?: string, location?: string): string | undefined {
+	const parts = [note?.trim(), time?.trim(), location?.trim()].filter(Boolean);
 	return parts.length > 0 ? parts.join(' · ') : undefined;
 }
 ---
@@ -187,8 +187,8 @@ function seminarSubline(time?: string, location?: string): string | undefined {
 											!listThumbHref && speakers.length >= 2;
 										const collageLayout =
 											speakers.length >= 3 ? 4 : speakers.length;
-										const subline = seminarSubline(s.data.time, s.data.location);
-										const searchHaystack = `${s.data.title} ${speakers.join(' ')}`.toLowerCase();
+										const subline = seminarSubline(s.data.note, s.data.time, s.data.location);
+										const searchHaystack = `${s.data.title} ${speakers.join(' ')} ${s.data.note ?? ''}`.toLowerCase();
 
 										return (
 											<li

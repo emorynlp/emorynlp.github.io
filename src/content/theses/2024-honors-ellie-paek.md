@@ -11,7 +11,7 @@ abstract: |
 term: "Spring 2024"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/10_z-aKs-xAiQyW7B3YaB9KBg7iqT-J-z/view?usp=share_link"
-paperUrl: "https://etd.library.emory.edu/concern/etds/79407z70z?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/79407z70z"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Bethany Mamola, Music, Emory University"

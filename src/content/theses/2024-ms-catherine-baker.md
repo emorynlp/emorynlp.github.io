@@ -11,7 +11,7 @@ abstract: |
 term: "Fall 2024"
 department: "Computer Science"
 slidesUrl: "https://drive.google.com/file/d/1oFOVLRpKMjiwez8uUXgu4wirm2_Mld5j/view?usp=sharing"
-paperUrl: "https://etd.library.emory.edu/concern/etds/qb98mg91w?locale=en"
+paperUrl: "https://etd.library.emory.edu/concern/etds/qb98mg91w"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Emily Wall, Computer Science,Emory University"

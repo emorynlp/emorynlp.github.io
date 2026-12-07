@@ -151,9 +151,6 @@ function tierUrl(tier: PeopleTier): string {
 											#
 										</a>{' '}
 										{headingBase}
-										{tier === 'visitor' ? (
-											<span class="muted people-tier-note">Guest researchers & visiting scholars</span>
-										) : null}
 									</h2>
 
 									<div
@@ -236,13 +233,6 @@ function tierUrl(tier: PeopleTier): string {
 
 	.people-tier-anchor:hover {
 		opacity: 0.85;
-	}
-
-	.people-tier-note {
-		display: block;
-		font-size: 0.88rem;
-		font-weight: 500;
-		margin-top: 0.35rem;
 	}
 
 	.people-grid-item {

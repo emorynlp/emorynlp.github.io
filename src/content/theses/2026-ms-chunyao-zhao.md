@@ -16,6 +16,7 @@ abstract: |
   Follow-up comparisons showed that the two methods introduced different distortions: sub scene-based scoring preserved local evidence but flattened it through averaging, while full-episode scoring often imposed a dominant evaluative direction and suppressed counter-evidence. The thesis does not claim to have built or disproved a general long-term memory system. Its contribution is instead a documented research trajectory: an originally broad memory-oriented project that contracted into a narrower, testable profiling experiment, whose final hypothesis was falsified, and whose intermediate representational results remained the most defensible outcome of the work.
 term: "Spring 2026"
 department: "Computer Science"
+paperUrl: "https://etd.library.emory.edu/concern/etds/g732db647"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "Michelangelo Grigni, Philosophy, Emory University"

@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { siteHref } from '../../lib/siteHref';
+import { formatCalendarDateLongMonth } from '../../lib/dates';
 import { publicationAbstractParagraphs } from '../../lib/publicationAbstract';
 import { buildPublicationAuthorSlugLookup, slugForPublicationAuthor } from '../../lib/publicationAuthorLinks';
 import { getCollection, getEntry, render } from 'astro:content';
@@ -61,6 +62,7 @@ const descriptionParts = [
 		<article class="publications-detail-article">
 			<header class="publications-detail-header">
 				<h1 class="publications-detail-title">{d.title}</h1>
+				{d.note ? <p class="muted">{d.note}</p> : null}
 
 				{
 					speakers.length > 0 ? (
@@ -127,7 +129,7 @@ const descriptionParts = [
 					class="publications-detail-meta-value publications-detail-meta-value--tabular publications-detail-meta-value-cell"
 					aria-labelledby="seminar-date-label"
 				>
-					{d.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+					{formatCalendarDateLongMonth(d.date)}
 				</div>
 				{
 					timeLabel ? (

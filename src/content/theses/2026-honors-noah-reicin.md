@@ -14,6 +14,7 @@ abstract: |
   Phase 2 extends this work by testing whether prompt-tuning interventions can restore execution control under the jumping condition at scales up to 300 questions per prompt. Four prompt families are evaluated: current (baseline), plan-first, explicit-path, and generate-path. A key finding is the divergence between coverage, whether the model attempts all required steps, and accuracy, whether it executes them correctly. Structured prompts raise coverage from ∼21% to ∼90%, largely solving the completion problem, while accuracy improves only from ∼2% to ∼22%, revealing that order failure and completion failure are largely independent. A further finding, the path representation effect, shows that model-generated traversal paths outperform algorithmically supplied paths of identical format by ∼17%, suggesting execution fidelity depends on the process by which structural representations are produced.
 term: "Spring 2026"
 department: "Computer Science"
+paperUrl: "https://etd.library.emory.edu/concern/etds/08612q018"
 committee:
   - "Jinho D. Choi, Computer Science, Emory University (Chair)"
   - "John Lysaker, Philosophy, Emory University"

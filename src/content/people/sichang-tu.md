@@ -26,4 +26,4 @@ education:
     endYear: 2019
     notes: China
 ---
-**Sichang Tu** earned a PhD in Computer Science and Informatics from Emory University (Fall 2026). After Emory, Sichang joined [Amazon Web Services](https://aws.amazon.com) as a research scientist.
+**Sichang Tu** earned a PhD in Computer Science and Informatics from Emory University (Fall 2026). After Emory, Sichang joined [Amazon](https://www.amazon.com) as a research scientist.
