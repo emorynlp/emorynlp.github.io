@@ -39,4 +39,5 @@ abstract: >-
   Theory-of-Mind benchmarks. Together, these studies will show where current models
   fail to follow human reasoning in conversation and test whether explicitly
   maintaining it helps.
+slidesUrl: 'https://drive.google.com/file/d/1xRFvmsIhJobvgRICaa8EaCf-8hxxBykP/view?usp=sharing'
 ---
